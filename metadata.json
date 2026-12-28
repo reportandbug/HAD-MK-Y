@@ -1,0 +1,6 @@
+{
+  "name": "Tuğra'nın Grubu — Kadıköy",
+  "description": "Saf HTML/CSS/ES Modules ve Three.js ile geliştirilmiş, Kadıköy ve Yalova Elmalı bölgelerini içeren atmosferik suç sandbox oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
